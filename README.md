@@ -66,9 +66,11 @@ python3 tools/make_assets.py icon   # 앱 아이콘 다시 만들기
 
 ```bash
 git push origin main
-gh api -X POST repos/yeonggyulim/daily-brain-puzzle/pages \
-  -f 'source[branch]=main' -f 'source[path]=/'
 ```
+
+- 저장소 생성·Pages 설정은 Pickle의 GitHub 연결 토큰으로는 API가 403(`Resource not accessible by integration`)을
+  돌려주므로, GitHub 웹 UI(저장소 만들기 → Settings → Pages → Branch: `main` / root → Save)에서 설정했습니다.
+- 코드 push는 `git push origin main`으로 그대로 됩니다.
 
 ## 참고
 
