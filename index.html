@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>매일 1문제 두뇌 퍼즐 | 오늘의 두뇌 퍼즐 — 도형·수열·논리 추론</title>
+<meta name="description" content="매일 자정(한국 시간) 새로 나오는 두뇌 퍼즐 1문제. 도형 행렬·수열·암호 추리를 워들처럼 풀고 소요 시간과 연속 참여 기록을 공유하세요. 모든 문제에 명확한 정답 해설과 무한 연습 모드를 제공합니다.">
+<meta name="keywords" content="두뇌 퍼즐,매일 퍼즐,멘사 퍼즐,아이큐 테스트,도형 추론,수열 문제,논리 퍼즐,무료 두뇌 게임,워들 한국어,오늘의 퍼즐,브레인 트레이닝">
+<meta name="author" content="임영규">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://yeonggyulim.github.io/daily-brain-puzzle/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오늘의 두뇌 퍼즐">
+<meta property="og:title" content="매일 1문제 두뇌 퍼즐 — 오늘의 문제">
+<meta property="og:description" content="매일 자정 새 문제 1개. 도형 행렬·수열·암호 추리를 풀고, 소요 시간과 연속 기록을 친구에게 공유하세요.">
+<meta property="og:url" content="https://yeonggyulim.github.io/daily-brain-puzzle/">
+<meta property="og:image" content="https://yeonggyulim.github.io/daily-brain-puzzle/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="오늘의 두뇌 퍼즐 — 3×3 도형 행렬, 수열, 암호 추리">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="매일 1문제 두뇌 퍼즐 — 오늘의 문제">
+<meta name="twitter:description" content="매일 자정 새 문제 1개. 도형 행렬·수열·암호 추리를 풀고 기록을 공유하세요.">
+<meta name="twitter:image" content="https://yeonggyulim.github.io/daily-brain-puzzle/assets/og-image.png">
+
+<meta name="theme-color" content="#0a0d18" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f6fb" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-title" content="두뇌 퍼즐">
+<meta name="application-name" content="두뇌 퍼즐">
+
+<script>
+  // 화면 모드(밝게/어둡게)를 첫 페인트 전에 복원해 깜빡임을 막는다
+  (function () {
+    try {
+      var saved = JSON.parse(localStorage.getItem('dbp.v1') || '{}');
+      var theme = (saved && saved.prefs && saved.prefs.theme)
+        || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "오늘의 두뇌 퍼즐",
+      "alternateName": "매일 1문제 두뇌 퍼즐",
+      "url": "https://yeonggyulim.github.io/daily-brain-puzzle/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko",
+      "description": "매일 자정(한국 시간) 새로 나오는 두뇌 퍼즐 1문제. 도형 행렬·수열·암호 추리 3가지 유형이 순환하며, 정답 해설과 무한 연습 모드를 제공합니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "매일 자정 새 퍼즐 1문제 (한국 시간 기준, 전 세계 동일 문제)",
+        "도형 행렬 · 수열 추론 · 암호 추리 3가지 유형 순환",
+        "소요 시간·시도 횟수 기반 오늘의 등급",
+        "연속 참여(스트릭) 기록과 결과 텍스트 공유",
+        "무한 연습 모드 (유형·난이도 선택)"
+      ],
+      "author": { "@type": "Person", "name": "임영규" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "오늘의 퍼즐은 언제 바뀌나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매일 한국 시간 0시(UTC 15시)에 새 문제로 바뀝니다. 날짜를 시드로 문제를 만들기 때문에 전 세계 어디서 접속해도 같은 날에는 같은 문제가 나옵니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정답이 정말 하나뿐인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 모든 문제는 생성 직후 자동 검증을 거칩니다. 보기 4개 중 규칙을 만족하는 것은 정확히 하나이며, 수열 문제는 다른 해석(등차·등비·계차·피보나치형·두 수열 교차 등)으로 풀어도 같은 답이 나오도록 확인합니다. 암호 추리는 가능한 모든 3자리 조합(648가지)을 전수 탐색해 해가 하나임을 확인합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "기록은 어디에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "풀이 기록(시도 횟수·소요 시간·연속 일수)은 서버가 아니라 사용 중인 브라우저의 localStorage에만 저장됩니다. 로그인도, 개인정보 입력도 필요 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "완전히 무료입니다. 회원가입·광고 팝업 없이 오늘의 문제 1개와 연습 모드를 무제한으로 즐길 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<div class="bg-deco" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="grid-lines"></span>
+</div>
+
+<header class="site-head">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" role="img" aria-label="두뇌 퍼즐 로고">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#39d3b3"/>
+          </linearGradient>
+        </defs>
+        <rect x="3" y="3" width="42" height="42" rx="13" fill="url(#lg)" opacity=".16"/>
+        <rect x="3" y="3" width="42" height="42" rx="13" fill="none" stroke="url(#lg)" stroke-width="1.6"/>
+        <path d="M17 15h7v7h-7z" fill="url(#lg)" opacity=".95"/>
+        <path d="M24 15h7v7h-7z" fill="url(#lg)" opacity=".45"/>
+        <path d="M17 22h7v7h-7z" fill="url(#lg)" opacity=".45"/>
+        <path d="M24 22h7v7h-7z" fill="url(#lg)" opacity=".95"/>
+        <circle cx="20" cy="33.5" r="2.1" fill="url(#lg)"/>
+        <circle cx="26" cy="33.5" r="2.1" fill="url(#lg)" opacity=".5"/>
+      </svg>
+    </span>
+    <div class="brand-text">
+      <h1>오늘의 두뇌 퍼즐</h1>
+      <p>매일 1문제 · 정답 해설 · 완전 무료</p>
+    </div>
+  </div>
+  <button class="icon-btn" id="themeToggle" type="button" aria-label="밝은 화면과 어두운 화면 전환" title="화면 모드 전환">
+    <span class="ico-sun" aria-hidden="true">☀️</span>
+    <span class="ico-moon" aria-hidden="true">🌙</span>
+  </button>
+</header>
+
+<nav class="tabs" aria-label="모드 선택">
+  <button class="tab is-active" id="tabToday" data-view="today" type="button" aria-selected="true" role="tab">오늘의 퍼즐</button>
+  <button class="tab" id="tabPractice" data-view="practice" type="button" aria-selected="false" role="tab">연습 모드</button>
+  <span class="tab-glider" aria-hidden="true"></span>
+</nav>
+
+<main id="main">
+  <!-- ══════════ 오늘의 퍼즐 ══════════ -->
+  <section class="view" id="viewToday" aria-labelledby="tabToday">
+    <div class="meta-row">
+      <span class="chip chip-date" id="dateChip">—</span>
+      <span class="chip chip-type" id="typeChip">—</span>
+      <span class="chip chip-diff" id="diffChip">—</span>
+      <span class="chip chip-streak" id="streakChip" title="연속 참여일">🔥 0일</span>
+    </div>
+
+    <article class="card puzzle-card" id="todayCard">
+      <div class="puzzle-head">
+        <p class="prompt" id="todayPrompt">문제를 준비하는 중…</p>
+        <p class="hud" aria-live="off">
+          <span class="hud-item"><span class="hud-label">시간</span><b id="todayTimer">00:00</b></span>
+          <span class="hud-item"><span class="hud-label">시도</span><b id="todayAttempts">0 / 4</b></span>
+        </p>
+      </div>
+
+      <div class="board" id="todayBoard" aria-live="polite"></div>
+
+      <div class="options" id="todayOptions" role="group" aria-label="보기 선택"></div>
+
+      <div class="puzzle-foot">
+        <button class="ghost-btn" id="todayHintBtn" type="button">💡 힌트 보기</button>
+        <p class="hint-text" id="todayHint" hidden></p>
+      </div>
+
+      <div class="feedback" id="todayFeedback" role="status" aria-live="polite"></div>
+
+      <section class="explain" id="todayExplain" hidden aria-labelledby="todayExplainTitle">
+        <h2 id="todayExplainTitle">정답 해설</h2>
+        <ul id="todayExplainList"></ul>
+      </section>
+    </article>
+
+    <section class="card result-card" id="todayResult" hidden aria-live="polite"></section>
+
+    <div class="strip" aria-live="off">
+      <span>다음 문제까지</span>
+      <b id="countdown">--:--:--</b>
+      <span class="strip-sub">매일 한국 시간 0시에 새 문제</span>
+    </div>
+
+    <section class="card stats-card" aria-labelledby="statsTitle">
+      <h2 id="statsTitle">내 기록</h2>
+      <div class="stats" id="statsGrid">
+        <div class="stat"><b id="statStreak">0</b><span>연속 일수</span></div>
+        <div class="stat"><b id="statBest">0</b><span>최고 연속</span></div>
+        <div class="stat"><b id="statTotal">0</b><span>푼 문제</span></div>
+        <div class="stat"><b id="statFirst">0</b><span>1트 성공</span></div>
+        <div class="stat"><b id="statBestTime">—</b><span>최고 기록</span></div>
+        <div class="stat"><b id="statAvg">—</b><span>평균 시간</span></div>
+      </div>
+      <p class="stats-note">기록은 이 브라우저에만 저장됩니다. 시크릿 모드나 다른 기기에서는 이어지지 않아요.</p>
+    </section>
+  </section>
+
+  <!-- ══════════ 연습 모드 ══════════ -->
+  <section class="view" id="viewPractice" hidden aria-labelledby="tabPractice">
+    <div class="practice-bar">
+      <div class="chip-group" id="typeChips" role="group" aria-label="유형 선택">
+        <button class="pill is-on" data-type="all" type="button">전체</button>
+        <button class="pill" data-type="shape" type="button">도형 행렬</button>
+        <button class="pill" data-type="number" type="button">숫자 추론</button>
+        <button class="pill" data-type="logic" type="button">암호 추리</button>
+      </div>
+      <div class="chip-group" id="diffChips" role="group" aria-label="난이도 선택">
+        <button class="pill" data-diff="easy" type="button">쉬움</button>
+        <button class="pill is-on" data-diff="normal" type="button">보통</button>
+        <button class="pill" data-diff="hard" type="button">어려움</button>
+      </div>
+    </div>
+
+    <article class="card puzzle-card">
+      <div class="puzzle-head">
+        <p class="prompt" id="practicePrompt">연습 문제를 준비하는 중…</p>
+        <p class="hud">
+          <span class="hud-item"><span class="hud-label">시간</span><b id="practiceTimer">00:00</b></span>
+          <span class="hud-item"><span class="hud-label">풀이</span><b id="practiceCount">0문제</b></span>
+        </p>
+      </div>
+
+      <div class="board" id="practiceBoard" aria-live="polite"></div>
+      <div class="options" id="practiceOptions" role="group" aria-label="보기 선택"></div>
+
+      <div class="puzzle-foot">
+        <button class="ghost-btn" id="practiceHintBtn" type="button">💡 힌트 보기</button>
+        <button class="ghost-btn" id="practiceNewBtn" type="button">새 문제</button>
+      </div>
+      <p class="hint-text" id="practiceHint" hidden></p>
+      <div class="feedback" id="practiceFeedback" role="status" aria-live="polite"></div>
+
+      <section class="explain" id="practiceExplain" hidden>
+        <h2>정답 해설</h2>
+        <ul id="practiceExplainList"></ul>
+      </section>
+    </article>
+
+    <p class="practice-note">연습 모드 기록은 연속 참여 일수에 포함되지 않습니다. 마음껏 틀려 보세요.</p>
+  </section>
+
+  <!-- ══════════ 소개 · SEO ══════════ -->
+  <section class="article">
+    <h2>매일 1문제, 5분이면 충분한 두뇌 퍼즐</h2>
+    <p>
+      <strong>오늘의 두뇌 퍼즐</strong>은 하루에 딱 한 문제만 내는 무료 두뇌 훈련 게임입니다.
+      워들처럼 날짜마다 문제가 하나로 정해져 있어, 전 세계 사람이 같은 날 같은 문제를 풀고
+      소요 시간과 연속 참여 기록을 겨룰 수 있습니다. 로그인도, 앱 설치도 필요 없고
+      휴대폰 브라우저에서 바로 시작됩니다.
+    </p>
+
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="f-ico" aria-hidden="true">🔷</span>
+        <h3>도형 행렬</h3>
+        <p>3×3 격자의 도형에서 종류·회전·개수·채움 규칙을 읽고 빈칸을 채웁니다. 멘사 도형 추론 문제와 같은 방식입니다.</p>
+      </div>
+      <div class="feature">
+        <span class="f-ico" aria-hidden="true">🔢</span>
+        <h3>수열·격자 추론</h3>
+        <p>등차·등비·계차·피보나치형·두 수열 교차 등 규칙은 항상 하나로 떨어집니다. 격자에서는 가로·세로 변화량을 따로 봅니다.</p>
+      </div>
+      <div class="feature">
+        <span class="f-ico" aria-hidden="true">🔐</span>
+        <h3>암호 추리</h3>
+        <p>3~4개의 단서로 3자리 자물쇠를 엽니다. 후보 648가지를 단서 하나씩으로 좁히는 과정이 해설에 그대로 나옵니다.</p>
+      </div>
+    </div>
+
+    <h2>이렇게 풀면 더 빨라집니다</h2>
+    <ol class="steps">
+      <li><b>한 줄만 먼저 보세요.</b> 도형 행렬은 빈칸과 같은 가로줄·세로줄에서 “무엇이 같은지”를 찾는 문제입니다.</li>
+      <li><b>차이를 적어 보세요.</b> 수열은 이웃한 항의 차이(또는 비율)를 종이에 쓰면 규칙이 90% 보입니다.</li>
+      <li><b>강한 단서부터!</b> 암호 추리는 숫자의 합, “들어 있지 않은 숫자”처럼 후보를 많이 지우는 단서를 먼저 적용하세요.</li>
+    </ol>
+
+    <h2>자주 묻는 질문</h2>
+    <details>
+      <summary>새 문제는 언제 나오나요?</summary>
+      <p>매일 한국 시간 0시(UTC 15:00)입니다. 화면 아래 카운트다운이 다음 문제까지 남은 시간을 알려 줍니다.</p>
+    </details>
+    <details>
+      <summary>정답이 여러 개일 수 있지 않나요?</summary>
+      <p>아니요. 모든 문제는 만들자마자 자동 검증을 통과한 것만 출제됩니다. 보기 4개 중 규칙을 만족하는 것은 정확히 1개이고, 수열은 다른 해석으로 풀어도 같은 답이 나오는지, 암호 추리는 648가지 전수 탐색으로 해가 하나인지 확인합니다. 그래서 해설에 적힌 규칙과 다른 방식으로 접근해도 같은 답에 도달합니다.</p>
+    </details>
+    <details>
+      <summary>기록이 사라졌어요.</summary>
+      <p>기록은 브라우저 저장소(localStorage)에만 남습니다. 시크릿 모드, 브라우저 데이터 삭제, 기기 변경 시에는 이어지지 않습니다.</p>
+    </details>
+    <details>
+      <summary>등급(IQ)은 진짜 IQ인가요?</summary>
+      <p>아니요. 풀이 시간과 시도 횟수를 재미있게 표현한 오늘의 등급일 뿐, 실제 지능 지수와는 관계가 없습니다.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p class="foot-links">
+    <a href="https://github.com/yeonggyulim/daily-brain-puzzle" target="_blank" rel="noopener">GitHub 저장소</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://yeonggyulim.github.io/" target="_blank" rel="noopener">블로그</a>
+    <span aria-hidden="true">·</span>
+    <a href="#main">맨 위로</a>
+  </p>
+  <p class="foot-note">만든 사람 임영규 · 문제와 기록은 모두 이 브라우저에서 만들어지고 저장됩니다.</p>
+  <p class="foot-note foot-dim">© 2026 오늘의 두뇌 퍼즐 · 재미로 즐기는 퍼즐이며 의학적·심리학적 효과를 주장하지 않습니다.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript>
+  <div class="noscript">이 페이지는 자바스크립트로 문제를 만들고 채점합니다. 브라우저에서 자바스크립트를 켜 주세요.</div>
+</noscript>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

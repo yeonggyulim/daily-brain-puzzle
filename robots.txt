@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeonggyulim.github.io/daily-brain-puzzle/sitemap.xml

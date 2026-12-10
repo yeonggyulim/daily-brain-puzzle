@@ -1,0 +1,11 @@
+{
+  "name": "daily-brain-puzzle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "매일 1문제 두뇌 퍼즐 — 워들 스타일 일일 추론 퍼즐",
+  "scripts": {
+    "test": "node tests/engine.test.mjs",
+    "serve": "python3 -m http.server 4173"
+  }
+}
